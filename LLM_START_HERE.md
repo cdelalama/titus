@@ -73,8 +73,8 @@ Recommended reading order:
 
 Source of truth: docs/llm/HANDOFF.md.
 - Last Updated: 2026-03-01 - Claude Opus 4.6
-- Working on: Initial LLM-DocKit adoption
-- Status: Fresh fork from praetorian-inc/titus with LLM-DocKit v4.4.0 scaffold applied
+- Working on: Document build/deploy/usage instructions
+- Status: Fork with LLM-DocKit scaffold. Build and deploy playbook documented. Not yet compiled.
 
 Keep this section synchronized with the "Current Status" block in docs/llm/HANDOFF.md.
 

@@ -5,8 +5,8 @@ This file is the current operational snapshot. Long-form rationale lives in `doc
 
 ## Current Status
 - Last Updated: 2026-03-01 - Claude Opus 4.6
-- Session Focus: Initial LLM-DocKit adoption
-- Status: Fresh fork from praetorian-inc/titus. LLM-DocKit v4.4.0 scaffold applied. No custom code changes yet.
+- Session Focus: Document build/deploy/usage instructions
+- Status: Fork with LLM-DocKit scaffold. Build and deploy playbook documented. Not yet compiled.
 
 ## Project Summary
 
@@ -25,10 +25,10 @@ This file is the current operational snapshot. Long-form rationale lives in `doc
 **Current version:** 0.1.0
 
 ## Next Steps
-1. Explore upstream codebase in depth (rule engine, validator architecture)
-2. Identify areas for custom rules targeting internal infrastructure
-3. Set up local build environment (Go 1.23+, optional Vectorscan)
-4. Run existing test suite to establish baseline
+1. Build the binary (`make build-pure`) and verify it runs
+2. Run existing test suite to establish baseline (`make test`)
+3. Explore upstream codebase in depth (rule engine, validator architecture)
+4. Identify areas for custom rules targeting internal infrastructure
 5. Plan custom validators for internal services
 
 ## Key Decisions (Links)
