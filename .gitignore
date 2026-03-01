@@ -37,5 +37,4 @@ coverage.out
 # Claude output
 .feature-development/
 .capability-development/
-.claude/
 .worktrees/
