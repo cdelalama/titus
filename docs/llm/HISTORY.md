@@ -1,3 +1,5 @@
+- 2026-12-24 - Codex - Source 0.1.1. Adopt DocKit 4.34.4 for [topic recovery](RESUME.md) and the upgrade choice. See [scope and ownership](DOCKIT_ADOPTION.md). Prior evidence and product work retained. Trace: role=executor; state=dockit-source-adoption; validation=compare-managed-files-and-cold-retrieval; next=verify-published-checkout. Dossier=no_change.
+
 # LLM Change History
 
 Append new entries at the top so the most recent activity is easiest to find. Follow the required format:

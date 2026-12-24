@@ -1,10 +1,12 @@
-<!-- doc-version: 0.1.0 -->
+<!-- doc-version: 0.1.1 -->
 # LLM Work Handoff
 
 This file is the current operational snapshot. Long-form rationale lives in `docs/llm/DECISIONS.md`.
 
 ## Current Status
-- Last Updated: 2026-03-01 - Claude Opus 4.6
+- Last Updated: 2026-12-24 - Codex. [DocKit 4.34.4](DOCKIT_ADOPTION.md) for topic recovery and upgrade prompts. Product scope unchanged.
+- The current source version is 0.1.1 for this tooling update. Older version and toolkit references below describe earlier checkpoints.
+- Previous checkpoint: 2026-03-01 - Claude Opus 4.6
 - Session Focus: Document build/deploy/usage instructions
 - Status: Fork with LLM-DocKit scaffold. Build and deploy playbook documented. Not yet compiled.
 
@@ -25,6 +27,8 @@ This file is the current operational snapshot. Long-form rationale lives in `doc
 **Current version:** 0.1.0
 
 ## Next Steps
+
+Read `docs/llm/DOCKIT_ADOPTION.md` for the tooling scope before the existing product steps.
 1. Build the binary (`make build-pure`) and verify it runs
 2. Run existing test suite to establish baseline (`make test`)
 3. Explore upstream codebase in depth (rule engine, validator architecture)

@@ -4,6 +4,13 @@ All notable changes to this fork are documented in this file.
 
 This project follows Semantic Versioning (SemVer): MAJOR.MINOR.PATCH.
 
+## [0.1.1] - 2026-12-24
+
+### Changed
+
+- Adopt DocKit 4.34.4 for topic recovery and a choice before future upgrades.
+  [Recovery procedure](docs/RESUMING_WORK.md). Preserve project-specific checks and earlier evidence.
+
 ## [0.1.0] - 2026-03-01
 
 ### Added

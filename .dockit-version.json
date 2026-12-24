@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "version": "4.34.4",
+  "mode": "full",
+  "owner_files": [
+    "docs/version-sync-manifest.yml"
+  ],
+  "excluded_sections": [],
+  "managed_sha256": "d01a8df953b29e168bb825ad54a74e35e5e44d7feb9c20d3e2827454ad5e7b4b",
+  "source": "465eb09deb03bb88741847ec3c31b827c0af41ea"
+}
